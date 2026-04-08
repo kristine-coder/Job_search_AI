@@ -1,0 +1,6 @@
+---
+description: 
+alwaysApply: true
+---
+
+Always create a new branch for every new feature.  Description: Whenever a new feature is implemented, it must be developed in a separate branch instead of the main branch.  Guidelines: - Do not commit new features directly to main/master. - Create a new branch before starting development. - Use descriptive branch names (e.g., feature/login-system, feature/payment-integration). - Keep each branch focused on a single feature. - Merge the branch into main only after the feature is complete and tested.

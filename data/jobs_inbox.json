@@ -1,0 +1,13 @@
+[
+  {
+    "company": "Example SaaS Co",
+    "title": "Backend Engineer",
+    "job_url": "https://example.com/careers/backend-engineer",
+    "job_description": "We need a backend engineer with Python, FastAPI, and SQL. You will design APIs, work with PostgreSQL, and collaborate with the product team. Requirements: 3+ years Python, experience with REST APIs, testing mindset."
+  },
+  {
+    "company": "Demo Fintech",
+    "title": "Python Developer",
+    "job_description": "Build data pipelines and internal tools using Python. Nice to have: pandas, Docker, basic cloud experience (AWS or GCP)."
+  }
+]

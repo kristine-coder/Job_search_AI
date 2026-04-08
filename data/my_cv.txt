@@ -1,0 +1,20 @@
+Jane Doe
+Software Engineer
+Tbilisi, Georgia | email@example.com
+
+SUMMARY
+Backend-focused engineer with experience in Python, APIs, and relational databases. Interested in fintech and SaaS products.
+
+EXPERIENCE
+Senior Developer | LocalTech — 2021–present
+- Python services and PostgreSQL
+- REST APIs and code review
+
+Developer | StarterCorp — 2018–2021
+- Feature development in Python
+
+SKILLS
+Python, SQL, Git, Linux, FastAPI (learning), Docker basics
+
+EDUCATION
+B.Sc. Computer Science

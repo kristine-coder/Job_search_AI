@@ -1,0 +1,16 @@
+{
+  "job_titles": ["Python Developer", "Backend Engineer", "Data Engineer"],
+  "locations": ["Tbilisi", "Remote"],
+  "salary_min": 2000,
+  "salary_currency": "USD",
+  "industries": ["Fintech", "SaaS", "Startup"],
+  "blacklist_companies": ["CompanyX", "CompanyY"],
+  "match_threshold": 70,
+  "max_applications_per_day": 10,
+  "auto_send": false,
+  "notify_email": "your@email.com",
+  "languages": ["English", "Georgian"],
+  "llm_backend": "ollama",
+  "ollama_model": "llama3.2",
+  "ollama_base_url": "http://127.0.0.1:11434"
+}
